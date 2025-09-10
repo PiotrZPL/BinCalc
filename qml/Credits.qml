@@ -14,7 +14,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 import QtQuick 2.4
-import Ubuntu.Components 1.3
+import Lomiri.Components 1.3
 import "./"
 
 Item {
@@ -27,11 +27,11 @@ Item {
             creditsModel.append({ name: "Piotr Perzyński - for substantive support", title: i18n.tr("Huge thanks to:"), url: "https://github.com/stratek123"})
             creditsModel.append({ name: "Pavel Prosto - for example-calculator", title: i18n.tr("Huge thanks to:"), url: "https://github.com/pavelprosto94" })
             creditsModel.append({ name: "Johan Guerreros - for Vulgry", title: i18n.tr("Huge thanks to:"), url: "https://launchpad.net/~johangm90" })
-            creditsModel.append({ name: "The UBports Foundation - for Ubuntu Touch", title: i18n.tr("Huge thanks to:"), url: "https://ubports.com/foundation/ubports-foundation" })
+            creditsModel.append({ name: "The UBports Foundation - for Lomiri Touch", title: i18n.tr("Huge thanks to:"), url: "https://ubports.com/foundation/ubports-foundation" })
         }
     }
 
-    UbuntuListView {
+    LomiriListView {
         id: credits
 
         currentIndex: -1
